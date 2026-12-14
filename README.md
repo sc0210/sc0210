@@ -23,4 +23,4 @@ and I build full-stack tools on the side.
 C · C++ · Python · TypeScript · Linux · Git · Docker · CMake · GitHub Actions
 
 **Contact**
-[LinkedIn](https://www.linkedin.com/in/yu-cheng-chen-460aa1189/)
+[Website](https://sc0210.github.io/) · [LinkedIn](https://www.linkedin.com/in/yu-cheng-chen-460aa1189/)
